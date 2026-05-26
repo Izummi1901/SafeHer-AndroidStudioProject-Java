@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#FFF4EF">
+
+
+    <TextView
+        android:id="@+id/tvAppTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Emergency help\nneeded?"
+        android:textAlignment="center"
+        android:textColor="#242833"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Long press SOS to alert trusted contacts"
+        android:textColor="#7C7F88"
+        android:textSize="15sp"
+        android:layout_marginBottom="60dp" />
+
+    <FrameLayout
+        android:layout_width="280dp"
+        android:layout_height="280dp"
+        android:layout_marginBottom="38dp">
+
+        <View
+            android:layout_width="280dp"
+            android:layout_height="280dp"
+            android:background="@drawable/bg_sos_outer_circle" />
+
+        <Button
+            android:id="@+id/btnSos"
+            android:layout_width="190dp"
+            android:layout_height="190dp"
+            android:layout_gravity="center"
+            android:text="SOS"
+            android:textSize="42sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:letterSpacing="0.08"
+            android:background="@drawable/bg_sos_button"
+            android:elevation="18dp"
+            android:stateListAnimator="@null" />
+
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvTapHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Location + SMS will be sent after long press"
+        android:textColor="#7C7F88"
+        android:textSize="14sp"
+        android:layout_marginBottom="42dp" />
+
+    <Button
+        android:id="@+id/btnCall112"
+        android:layout_width="230dp"
+        android:layout_height="54dp"
+        android:text="Call 112"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/bg_secondary_button"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnManageContacts"
+        android:layout_width="230dp"
+        android:layout_height="54dp"
+        android:text="Manage Contacts"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="#E91E63"
+        android:background="@drawable/bg_light_button" />
+
+</LinearLayout>
